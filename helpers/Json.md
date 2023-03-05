@@ -197,7 +197,7 @@ Ejemplo:
 echo Json::unserialize('s:20:"{"username":"rep98"}";');
 // '{"username":"rep98"}'
  ```
-> Tanto la Función `serialize` como la función `unserialize` hacen uso de la clase [`Serializable`](helpers/Serializable) las cuales generan un error typo `SerializeError` si los datos a codificar o decodificar son erroneos.
+> Tanto la Función `serialize` como la función `unserialize` hacen uso de la clase [`Serializable`](Serializable) las cuales generan un error typo `SerializeError` si los datos a codificar o decodificar son erroneos.
 
 ### `error`
 ```php
@@ -232,7 +232,7 @@ var_dump(Json::decode('{ bar: "baz", }'));
 public static function collection(string $json): Arr
 ```
 
-Transforma una cadena `json` un una matriz dominanda por la clase [`Arr`](helpers/Arr)
+Transforma una cadena `json` un una matriz dominanda por la clase [`Arr`](Arr)
 
 Párametros
 
@@ -240,7 +240,7 @@ Párametros
 | :-- | :-: | :--: | :-- |
 | `$json` | `string` |  | La cadena `json` a convertir en matriz |
 
-Retorna [`Arr`](helpers/Arr)
+Retorna [`Arr`](Arr)
 
 Ejemplo:
 
@@ -285,7 +285,7 @@ Párametros
 | `$json` | `string` |  | La cadena a utilizar |
 
 
-Retorna [`Json`](helpers/Json)
+Retorna [`Json`](Json)
 
 Ejemplo:
 

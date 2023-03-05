@@ -1,3 +1,1 @@
-[Home](Home) | [Arr](Arr) | [Json](Json) | [Serializable](Serializable) 
-
-<p>&copy; rep98</p>
+<p style="width:100%;text-align:center;">&copy; rep98</p>
