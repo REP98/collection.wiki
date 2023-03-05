@@ -1,9 +1,9 @@
-## Metodos
-<details><summary>Estaticos</summary>
+<details><summary>Clases</summary>
 <p>
 
-### Estaticos
+- [Arr](Arr)
+- [Serializable](Serializable)
+- [Json](Json)
 
-- [From](Arr.md#from)
 </p>
 </details>

@@ -1,7 +1,3 @@
-<div style="text-align: center">
-
-\| [Home](Home.md) \| [Arr](Arr.md)\|
+[Home](Home) | [Arr](Arr) | [Json](Json) | [Serializable](Serializable) 
 
 <p>&copy; rep98</p>
-
-</div>
