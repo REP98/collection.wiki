@@ -42,7 +42,6 @@ $b = Arr::from($a); // $a
 $c = Arr::from(["test"=>"some"]); // Arr
 ```
 
-
 ### `fill`
 
 ```php
