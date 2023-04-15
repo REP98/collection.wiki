@@ -975,3 +975,78 @@ echo Str::upper("my name is robert");
 // print "MY NAME IS ROBERT"
 ```
 
+### `wordCount`
+```php
+public static function wordCount(string $string, ?string $characters = null): array|int
+```
+
+Cuenta la cantidad de palabras que hay en una cadena
+
+Parámetros
+
+| Nombre        | Tipo      | Default | Descripción                                                       |
+| :--           | :-:       | :--:    | :--                                                               |
+| `$string`     | `string`  |         | La cadena                                                         |
+| `$characters` | `?string` | `null`  | Lista adicional de caracteres, para tomar en cuenta como palabras |
+
+Retorna `array|int`
+
+Ejemplo:
+```php
+echo Str::wordCount("my name is robert");
+// print 4
+```
+
+### `wordTruncate`
+```php
+public static function wordTruncate(string $string, int $words= 100, string $end = "..." ): string
+```
+
+Limita una cadena por sus palabras
+
+Parámetros
+
+| Nombre    | Tipo     | Default | Descripción             |
+| :--       | :-:      | :--:    | :--                     |
+| `$string` | `string` |         | La cadena               |
+| `$words`  | `int`    | `100`   | La cantidad de Palabras |
+| `$end`    | `string` | `...`   | Fin de la cadena nueva  |
+
+
+Retorna `string`
+
+Ejemplo:
+```php
+echo Str::wordTruncate("my name is robert", 10);
+// print my name is...
+```
+
+### `wordWrap`
+```php
+ public static function wordWrap(
+        string $string,
+        int $width = 75,
+        string $break = "\n",
+        bool $cut_long_words = false
+    ): string
+```
+
+Recorta palabras y separa en linea
+
+Parámetros
+
+| Nombre            | Tipo     | Default | Descripción                        |
+| :--               | :-:      | :--:    | :--                                |
+| `$string`         | `string` |         | La cadena                          |
+| `$width`          | `int`    | `75`    | El ancho                           |
+| `$break`          | `string` | `\n`    | El separador                       |
+| `$cut_long_words` | `bool`   | `false` | Indica si se corta palabras largas |
+
+Retorna `string`
+
+Ejemplo:
+```php
+echo Str::wordWrap("Recorta palabras y separa en linea", 10, "<br>");
+// print "Recorta<br>palabras y<br>separa en<br>linea"
+```
+
